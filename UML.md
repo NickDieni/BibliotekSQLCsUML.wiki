@@ -5,3 +5,6 @@ I min use case har jeg lavet det sådan at man kan tilføje forfattere, bøgere 
 ![UseCase](https://github.com/NickDieni/BibliotekSQLCsUML/assets/111486419/9dd2d012-121e-4891-9a3c-1a69200b670f)
 
 ## E/R Diagram
+I mit E/R Diagram er der tre tables Bøger, Forfatter og Bibliotek. Fra bøger er der en primary key/PK til bibliotek, og fra forfatter er der en PK til bøger. Ellers er resten meget selv forklaret.
+
+![ERD](https://github.com/NickDieni/BibliotekSQLCsUML/assets/111486419/9d3ac4f5-4063-47b7-a437-874adf65ed44)
